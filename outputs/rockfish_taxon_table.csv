@@ -1,0 +1,40 @@
+"","sample_ID","taxon","reads","extraction_ID","haul","Bottom_type","Average_depth"
+"1","e03770_A_rkfish","Sebastes alutus",65348,"e03770",1,"trawlable",59.25
+"2","e03771_B_rkfish","Sebastes alutus",6660,"e03771",1,"trawlable",59.25
+"3","e03771_C_rkfish","Sebastes alutus",60567,"e03771",1,"trawlable",59.25
+"4","e03772_C_rkfish","Sebastes alutus",73285,"e03772",1,"trawlable",59.25
+"5","e03773_B_rkfish","Sebastes alutus",48074,"e03773",1,"trawlable",59.25
+"6","e03773_C_rkfish","Sebastes alutus",65480,"e03773",1,"trawlable",59.25
+"7","e03775_A_rkfish","Sebastes alutus",42131,"e03775",2,"trawlable",75
+"8","e03775_B_rkfish","Sebastes melanops",38814,"e03775",2,"trawlable",75
+"9","e03778_C_rkfish","Sebastes alutus",50759,"e03778",2,"trawlable",75
+"10","e03783_A_rkfish","Sebastes aleutianus",51473,"e03783",3,"trawlable",103.5
+"11","e03783_B_rkfish","Sebastes ruberrimus",44382,"e03783",3,"trawlable",103.5
+"12","e03783_C_rkfish","Sebastes ruberrimus",8224,"e03783",3,"trawlable",103.5
+"13","e03787_B_rkfish","Sebastes ciliatus_variabilis",50868,"e03787",4,"trawlable",174.75
+"14","e03801_C_rkfish","Sebastes maliger",51526,"e03801",7,"untrawlable",37
+"15","e03806_B_rkfish","Sebastes maliger",50403,"e03806",9,"untrawlable",79.75
+"16","e03807_A_rkfish","Sebastes zacentrus",62145,"e03807",9,"untrawlable",79.75
+"17","e03808_C_rkfish","Sebastes emphaeus_variegatus_wilsoni",58792,"e03808",9,"untrawlable",79.75
+"18","e03809_B_rkfish","Sebastes brevispinis",15519,"e03809",9,"untrawlable",79.75
+"19","e03809_B_rkfish","Sebastes emphaeus_variegatus_wilsoni",12633,"e03809",9,"untrawlable",79.75
+"20","e03812_A_rkfish","Sebastolobus alascanus",19621,"e03812",11,"trawlable",76.5
+"21","e03812_C_rkfish","Sebastes zacentrus",57833,"e03812",11,"trawlable",76.5
+"22","e03819_B_rkfish","Sebastes flavidus",36188,"e03819",12,"trawlable and untrawlable",98.5
+"23","e03819_C_rkfish","Sebastes alutus",70629,"e03819",12,"trawlable and untrawlable",98.5
+"24","e03820_A_rkfish","Sebastes brevispinis",43736,"e03820",12,"trawlable and untrawlable",98.5
+"25","e03820_B_rkfish","Sebastes aleutianus",39247,"e03820",12,"trawlable and untrawlable",98.5
+"26","e03820_C_rkfish","Sebastes borealis",66239,"e03820",12,"trawlable and untrawlable",98.5
+"27","e03824_B_rkfish","Sebastes borealis",12153,"e03824",13,"untrawlable",76.25
+"28","e03825_C_rkfish","Sebastes zacentrus",5426,"e03825",13,"untrawlable",76.25
+"29","e03833_A_rkfish","Sebastes proriger",42189,"e03833",18,"untrawlable",61.25
+"30","e03833_B_rkfish","Sebastes emphaeus_variegatus_wilsoni",38810,"e03833",18,"untrawlable",61.25
+"31","e03834_A_rkfish","Sebastes entomelas",47143,"e03834",18,"untrawlable",61.25
+"32","e03834_C_rkfish","Sebastes emphaeus_variegatus_wilsoni",67211,"e03834",18,"untrawlable",61.25
+"33","e03837_B_rkfish","Sebastes alutus",51526,"e03837",23,"trawlable",139.25
+"34","e03838_C_rkfish","Sebastes alutus",35630,"e03838",23,"trawlable",139.25
+"35","e03839_B_rkfish","Sebastes ruberrimus",37759,"e03839",23,"trawlable",139.25
+"36","e03845_C_rkfish","Sebastes variegatus",51786,"e03845",29,"untrawlable",127.75
+"37","e03853_C_rkfish","Sebastes alutus",97262,"e03853",36,"untrawlable",183
+"38","e03856_B_rkfish","Sebastes brevispinis",32641,"e03856",36,"untrawlable",183
+"39","e03856_C_rkfish","Sebastes pinniger",59541,"e03856",36,"untrawlable",183

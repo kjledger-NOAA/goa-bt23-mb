@@ -11,17 +11,18 @@ library(tidyverse)
 library(stringr)
 library(reshape2)
 rename <- dplyr::rename
+library(here)
 ```
 
 load sample metadata
 ```{r}
-metadata <- read.csv("/home/kimberly.ledger/goa-bt23-mb/data/GOA_BT2023_metadata.csv") %>%
+metadata <- read.csv(here("data/GOA_BT2023_metadata.csv")) %>%
   filter(amplicon == "rkfish")
 ```
 
 check sequence table outputs
 ```{r}
-asv_table <- readRDS("/home/kimberly.ledger/goa-bt23-mb/data/dadasnake_rkfish/filtered.seqTab.RDS") %>%
+asv_table <- readRDS(here("data/dadasnake_rkfish/filtered.seqTab.RDS")) %>%
   select(!Row.names)
 
 #transpose 
@@ -72,7 +73,7 @@ length(unique(asv_table_long$ASV))
 
 ## Step 1. Remove ASVs that don't get a taxonomic assignment 
 ```{r}
-taxonomy <- read.csv("/home/kimberly.ledger/goa-bt23-mb/outputs/rkfish_taxonomy_20250130_collapsed.csv") %>% 
+taxonomy <- read.csv(here("outputs/rkfish_taxonomy_20250130_collapsed.csv"))%>% 
   select(!X) %>%
   rename(ASV = qseqid)
 
@@ -597,9 +598,12 @@ rkfish_fig
 
 rkfish_fig %>% select(sample_ID, tot) %>% unique() %>% arrange(desc(tot))
 ```
+
 ```{r}
 #ggsave("/home/kimberly.ledger/goa-bt23-mb/figures/rkfish.png", plot = rkfish_fig, width = 12, height = 6, dpi = 300)
 ```
+
+
 
 
 ```{r}
@@ -678,13 +682,34 @@ read_summary
 ```
 
 
-
 ```{r}
 taxon_table_filter <- taxon_table %>%
   filter(!taxon %in% not_in_samples$taxon) %>%
   group_by(sample_ID) %>%
   mutate(Tot = sum(reads)) %>%
   filter(Tot > 2000)
+```
+
+only keep detections that make up 2% of total reads for a sample 
+```{r}
+taxon_table_filter2 <- taxon_table_filter %>%
+  mutate(Prop = reads/Tot) %>%
+  filter(Prop > 0.02) %>%
+  filter(sample_ID != "e03802_B_rkfish")
+```
+
+export data
+```{r}
+taxon_table_meta <- taxon_table_filter2 %>%
+  left_join(metadata_haul) %>%
+  filter(sample_type == "sample") %>%
+  select(!Tot) %>%
+  select(!Prop) %>%
+  select(!sample_type)
+```
+
+```{r}
+write.csv(taxon_table_meta, here("outputs/rockfish_taxon_table.csv"))
 ```
 
 
